@@ -1,8 +1,8 @@
-# Erzsó & István — Wedding
+# Andi & Andris — Wedding
 
-Wedding website for Erzsó and István, hosted on [GitHub Pages](https://pages.github.com/).
+Wedding website for Andi and Andris, hosted on [GitHub Pages](https://pages.github.com/).
 
-**Live site:** https://hovanion.github.io/wedding/
+**Live site:** https://andrisecker.github.io/wedding-page/
 
 ## Customize
 
@@ -15,7 +15,7 @@ Wedding website for Erzsó and István, hosted on [GitHub Pages](https://pages.g
 ## Local preview
 
 ```bash
-python3 -m http.server 8000
+python -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`.
