@@ -575,9 +575,9 @@ a:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
-  max-width: 1080px;
+  max-width: 720px;
   margin-inline: auto;
 }
 
@@ -590,18 +590,6 @@ a:hover {
   border: 1px solid rgba(184, 137, 106, 0.12);
 }
 
-.contact-icon {
-  color: var(--color-accent);
-  margin-bottom: 1rem;
-}
-
-.contact-icon svg {
-  display: block;
-  width: 1.75rem;
-  height: 1.75rem;
-  margin-inline: auto;
-}
-
 .contact-card h3 {
   font-family: var(--font-serif);
   font-size: 1.25rem;
@@ -611,12 +599,23 @@ a:hover {
 }
 
 .contact-link {
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   color: var(--color-accent-dark);
   text-decoration: none;
   font-size: 0.95rem;
   line-height: 1.5;
   word-break: break-word;
+  margin-top: 0.35rem;
+}
+
+.contact-link svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+  color: var(--color-accent);
 }
 
 .contact-link:hover {
