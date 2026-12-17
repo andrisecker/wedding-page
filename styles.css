@@ -426,60 +426,6 @@ a:hover {
   text-decoration: underline;
 }
 
-.music {
-  padding: 2.25rem 0;
-}
-
-.music .section-eyebrow {
-  margin-bottom: 0.35rem;
-}
-
-.music .section-title {
-  margin-bottom: 1rem;
-}
-
-.music-note {
-  text-align: center;
-  color: var(--color-muted);
-  max-width: 624px;
-  margin: -0.25rem auto 1rem;
-  font-size: 0.98rem;
-  line-height: 1.65;
-}
-
-.music-box {
-  max-width: 480px;
-  margin-inline: auto;
-  padding: 1.25rem 1.5rem;
-  background: var(--color-bg);
-  border-radius: var(--radius);
-  text-align: center;
-  box-shadow: var(--shadow-soft);
-}
-
-.music-icon {
-  font-size: 1.5rem;
-  color: var(--color-accent);
-  margin: 0 0 0.75rem;
-}
-
-.btn-spotify {
-  background: #1db954;
-  color: #fff;
-}
-
-.btn-spotify:hover {
-  transform: translateY(-2px);
-  background: #1aa34a;
-  text-decoration: none;
-}
-
-.music-hint {
-  margin: 0.65rem 0 0;
-  font-size: 0.78rem;
-  color: var(--color-muted);
-}
-
 .subpage {
   padding-top: 4rem;
 }
