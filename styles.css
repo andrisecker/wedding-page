@@ -77,6 +77,12 @@ a:hover {
   letter-spacing: 0.08em;
 }
 
+.nav-logo img {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
 .nav-links {
   display: flex;
   gap: 2rem;
