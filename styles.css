@@ -636,3 +636,28 @@ a:hover {
     transform: translateY(-7px) rotate(-45deg);
   }
 }
+
+/* Phone: picture between the text, not behind it */
+@media (max-width: 700px) {
+  .hero {
+    background: #ffffff;
+    min-height: auto;
+    padding: 6.5rem 1.25rem 3rem;
+  }
+
+  .hero-intro {
+    margin-top: 0;
+  }
+
+  .hero-intro::after {
+    content: "";
+    display: block;
+    aspect-ratio: 10 / 7;
+    margin: 2rem -0.5rem 0;
+    background: url("images/hero.jpg") center / contain no-repeat;
+  }
+
+  .countdown {
+    margin: 2rem 0 1rem;
+  }
+}
