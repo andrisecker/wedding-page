@@ -143,8 +143,8 @@ a:hover {
 }
 
 .hero-image {
-  width: min(92vw, 600px);
-  max-height: 50vh;
+  width: min(92vw, 900px);
+  max-height: 62vh;
   object-fit: contain;
   margin: 1.5rem auto 1rem;
 }
