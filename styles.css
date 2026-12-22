@@ -130,8 +130,8 @@ a:hover {
   color: #fff;
   background:
     linear-gradient(var(--color-hero-overlay), var(--color-hero-overlay)),
-    url("images/hero.jpg")
-    center / cover no-repeat;
+    url("images/hero.jpg") center / contain no-repeat,
+    #faf8f5;
   padding: 5rem 1.5rem 3rem;
 }
 
