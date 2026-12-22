@@ -128,11 +128,8 @@ a:hover {
   place-items: center;
   text-align: center;
   color: var(--color-text);
-  background:
-    linear-gradient(var(--color-hero-overlay), var(--color-hero-overlay)),
-    url("images/hero.jpg") center / contain no-repeat,
-    #ffffff;
-  padding: 5rem 1.5rem 3rem;
+  background: #ffffff;
+  padding: 6.5rem 1.25rem 3rem;
 }
 
 .hero-content {
@@ -142,7 +139,14 @@ a:hover {
 }
 
 .hero-intro {
-  margin-top: -5.5rem;
+  margin-top: 0;
+}
+
+.hero-image {
+  width: min(92vw, 600px);
+  max-height: 50vh;
+  object-fit: contain;
+  margin: 1.5rem auto 1rem;
 }
 
 .hero-eyebrow {
@@ -176,7 +180,7 @@ a:hover {
   display: flex;
   justify-content: center;
   gap: 1.25rem;
-  margin: 5.5rem 0 2rem;
+  margin: 2rem 0 1rem;
   flex-wrap: nowrap;
 }
 
@@ -637,27 +641,9 @@ a:hover {
   }
 }
 
-/* Phone: picture between the text, not behind it */
+/* Phone: no full-screen height, so no empty gaps */
 @media (max-width: 700px) {
   .hero {
-    background: #ffffff;
     min-height: auto;
-    padding: 6.5rem 1.25rem 3rem;
-  }
-
-  .hero-intro {
-    margin-top: 0;
-  }
-
-  .hero-intro::after {
-    content: "";
-    display: block;
-    aspect-ratio: 10 / 7;
-    margin: 2rem -0.5rem 0;
-    background: url("images/hero.jpg") center / contain no-repeat;
-  }
-
-  .countdown {
-    margin: 2rem 0 1rem;
   }
 }
