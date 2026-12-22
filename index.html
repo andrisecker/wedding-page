@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <header class="site-header">
@@ -66,7 +66,15 @@
         <h2 class="section-title">Legfontosabb tudnivalók</h2>
         <div class="details-grid">
           <article class="detail-card">
-            <div class="detail-icon" aria-hidden="true">♥</div>
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 9h4"/>
+                <path d="M12 7v5"/>
+                <path d="M14 22v-4a2 2 0 0 0-4 0v4"/>
+                <path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/>
+                <path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/>
+              </svg>
+            </div>
             <h3>Szentmise</h3>
             <p class="detail-time">Szombat, 15:30</p>
             <p>
@@ -91,13 +99,19 @@
             </p>
           </article>
         </div>
-        <div class="details-text">
+        <div class="details-text info-card">
+          <div class="info-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+              <path d="M2.5 7.5 9.5 12.2"/>
+              <path d="M21.5 7.5 14.5 12.2"/>
+              <path d="M12 16.2c-.4-.3-2.6-1.6-2.6-3.1a1.3 1.3 0 0 1 2.6-.4 1.3 1.3 0 0 1 2.6.4c0 1.5-2.2 2.8-2.6 3.1Z"/>
+            </svg>
+          </div>
           <h3>Ajándékozás</h3>
-          <p>
-            Annak örülnénk a legjobban, ha ajándékotok elférne egy borítékban.
-            A menyecsketáncra maximum fejenként egy sorsjegygyel készüljetek!
+          <p>Annak örülnénk a legjobban, ha ajándékotok elférne egy borítékban.
+             A menyecsketáncra maximum fejenként egy sorsjegygyel készüljetek!
           </p>
-        </div>
       </div>
     </section>
 
@@ -123,23 +137,8 @@
     <section id="info" class="section info-preview">
       <div class="container">
         <h2 class="section-title">További tudnivalók</h2>
-        <p class="info-intro">A leggyakoribb kérdésekre itt válaszolunk.</p>
+        <p class="info-intro">A leggyakrabban felmerülő kérdésekre itt válaszolunk.</p>
         <div class="info-grid">
-          <article class="info-card">
-            <div class="info-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 17h14v-3H5v3z"/>
-                <path d="M7 11l1.5-4h7L17 11"/>
-                <circle cx="7.5" cy="17.5" r="1.5"/>
-                <circle cx="16.5" cy="17.5" r="1.5"/>
-              </svg>
-            </div>
-            <h3>Parkolás</h3>
-            <p>A közelben szinte lehetetlen parkolni (a cirkusz és az állatkert parkolójában is pünkösdi forgalomra számíthattok).
-               A tömegközlekedést vagy taxit javasoljuk.
-               Ha ez megoldhatatlan, a közeli <a href="https://ligetbudapest.hu/latogatas/muzeum-melygarazs" target="_blank" rel="noopener noreferrer">Néprajzi múzeum mélygarázsa</a> működhet</p>
-            </p>
-          </article>
           <article class="info-card">
             <div class="info-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -153,6 +152,21 @@
             <p>A budapesti helyszín miatt, a szállásról mindenki maga gondoskodik.
                Ha segítségre van szükségetek, szóljatok!
                A közeli szállodák közül a Mirage és Alice hoteleket ajánljuk; továbbá az Airbnb-t és a kiváló éjszakai tömegközlekedést.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+                <circle cx="7" cy="17" r="2"/>
+                <path d="M9 17h6"/>
+                <circle cx="17" cy="17" r="2"/>
+              </svg>
+            </div>
+            <h3>Parkolás</h3>
+            <p>A közelben szinte lehetetlen parkolni (a cirkusz és az állatkert parkolójában is pünkösdi forgalomra számíthattok).
+               A tömegközlekedést vagy taxit javasoljuk.
+               Ha ez megoldhatatlan, a közeli <a href="https://ligetbudapest.hu/latogatas/muzeum-melygarazs" target="_blank" rel="noopener noreferrer">Néprajzi múzeum mélygarázsa</a> működhet</p>
             </p>
           </article>
           <article class="info-card">
@@ -186,7 +200,7 @@
     <section id="contact" class="section contact">
       <div class="container">
         <h2 class="section-title">Kapcsolat</h2>
-        <p class="contact-note">Ha bármi kérdésetek lenne, írjatok vagy hívjatok minket bizalommal.</p>
+        <p class="contact-note">Ha bármi kérdésetek lenne, írjatok vagy hívjatok minket bizalommal!</p>
         <div class="contact-grid">
           <article class="contact-card">
             <h3>Andi</h3>
@@ -217,7 +231,7 @@
 
   <footer class="site-footer">
     <p>Andi &amp; Andris — 2027. május 15.</p>
-    <p class="footer-note">Várunk szeretettel</p>
+    <p class="footer-note">Várunk szeretettel!</p>
   </footer>
 
   <script src="script.js"></script>

@@ -641,6 +641,15 @@ a:hover {
   }
 }
 
+.details-text.info-card {
+  max-width: 640px;
+  margin-top: 2.5rem;
+}
+
+.details-text.info-card .info-icon svg {
+  margin-inline: auto;
+}
+
 /* Phone: no full-screen height, so no empty gaps */
 @media (max-width: 700px) {
   .hero {
