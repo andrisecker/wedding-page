@@ -5,7 +5,7 @@
   --color-muted: #7a6f68;
   --color-accent: #b8896a;
   --color-accent-dark: #9a6f52;
-  --color-hero-overlay: rgba(255, 255, 255, 0.6);
+  --color-hero-overlay: rgba(255, 255, 255, 0.5);
   --font-serif: "Libre Caslon Text", Georgia, serif;
   --font-sans:  "Libre Caslon Text", Georgia, serif;
   --shadow-soft: 0 12px 40px rgba(61, 53, 48, 0.08);
