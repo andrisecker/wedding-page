@@ -629,3 +629,9 @@ a:hover {
     gap: 1.25rem;
   }
 }
+
+.hero-date sup {
+  font-size: 0.6em;
+  line-height: 0;
+  margin-left: 0.05em;
+}
