@@ -124,9 +124,22 @@ function setupFaqDeepLinks() {
   }
 }
 
+function setupLanguageSwitch() {
+  // keep the reader on the same section when switching language
+  document.querySelectorAll(".lang-switch a").forEach((link) => {
+    link.addEventListener("click", () => {
+      const active = document.querySelector(".nav-links a.is-active");
+      const hash = active ? active.getAttribute("href") : window.location.hash;
+      if (hash && hash.length > 1) {
+        link.href = link.getAttribute("href").split("#")[0] + hash;
+      }
+    });
+  });
+}
+
 updateCountdown();
 setInterval(updateCountdown, 1000);
 cleanHomeUrl();
 setupNavigation();
-setupGoogleFormEmbed();
 setupFaqDeepLinks();
+setupLanguageSwitch();
