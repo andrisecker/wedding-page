@@ -609,3 +609,9 @@ a:hover {
   line-height: 1.8;
   color: var(--color-muted);
 }
+
+.contact-photo {
+  width: min(80vw, 380px);
+  height: auto;
+  margin: 0 auto 3rem;
+}
