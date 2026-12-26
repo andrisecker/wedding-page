@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Festeggia con noi il nostro matrimonio.">
+  <title>Andi &amp; Andris</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="hu" href="https://www.andiesandris.hu/">
+  <link rel="alternate" hreflang="en" href="https://www.andiesandris.hu/en.html">
+  <link rel="alternate" hreflang="it" href="https://www.andiesandris.hu/it.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigazione principale">
+    <a href="#home" class="nav-logo"><img src="images/menu.svg" alt="Andi & Andris"></a>
+      <button class="nav-toggle" aria-label="Apri il menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#details">Dettagli</a></li>
+        <li><a href="#schedule">Programma</a></li>
+        <li><a href="#info">FAQ</a></li>
+        <li><a href="#contact">Contatti</a></li>
+      </ul>
+      <div class="lang-switch" aria-label="Nyelv / Language">
+        <a href="./" lang="hu" hreflang="hu">HU</a>
+        <a href="en.html" lang="en" hreflang="en">EN</a>
+        <a href="it.html" lang="it" hreflang="it" aria-current="page">IT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-intro">
+          <p class="hero-eyebrow">Vi invitiamo a celebrare il nostro amore</p>
+          <h1 class="hero-title"><img src="images/andi-andris.svg" alt="Andi & Andris"></h1>
+          <img class="hero-image" src="images/hero.jpg" alt="La Cappella di Ják ad acquerello">
+          <p class="hero-location">Budapest</p>
+          <p class="hero-date">15 maggio 2027</p>
+        </div>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="countdown-item">
+            <span class="countdown-value" id="days">—</span>
+            <span class="countdown-label">Giorni</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="hours">—</span>
+            <span class="countdown-label">Ore</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="minutes">—</span>
+            <span class="countdown-label">Minuti</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="seconds">—</span>
+            <span class="countdown-label">Secondi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section details">
+      <div class="container">
+        <p class="intro-note">
+          Non vediamo l'ora di dire il nostro grande «sì» e di festeggiare con voi!
+          Nel frattempo, abbiamo cercato di raccogliere qui tutto ciò che non stava nel vostro invito.
+        </p>
+        <h2 class="section-title">Quando e dove?</h2>
+        <div class="details-grid">
+          <article class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 9h4"/>
+                <path d="M12 7v5"/>
+                <path d="M14 22v-4a2 2 0 0 0-4 0v4"/>
+                <path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/>
+                <path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/>
+              </svg>
+            </div>
+            <h3>Santa Messa</h3>
+            <p class="detail-time">15:30</p>
+            <p>
+              Cappella di Ják<br>
+              <a href="https://www.google.com/maps/place/J%C3%A1ki+k%C3%A1polna/@47.5156531,19.0801383,17z/data=!3m1!4b1!4m6!3m5!1s0x4741db87116792bb:0xd6d17551cb7d9e0c!8m2!3d47.5156531!4d19.0827132!16s%2Fg%2F12lv5qq2d?hl=hu&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">1146 Budapest, Vajdahunyad sétány</a>
+            </p>
+          </article>
+          <article class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 22h8"/>
+                <path d="M7 10h10"/>
+                <path d="M12 15v7"/>
+                <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/>
+              </svg>
+            </div>
+            <h3>Cena</h3>
+            <p class="detail-time">19:45</p>
+            <p>
+              Castello di Vajdahunyad – Chiostro<br>
+              <a href="https://www.google.com/maps/place/Vajdahunyad+Castle/@47.5148896,19.0804844,17z/data=!3m1!4b1!4m6!3m5!1s0x4741db8711eda2a1:0xbcf7e467d55d9f8e!8m2!3d47.5148896!4d19.0830593!16zL20vMDZ6amJr?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">1146 Budapest, Vajdahunyad sétány</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section schedule">
+      <div class="container">
+        <h2 class="section-title">Come si svolgerà la giornata</h2>
+        <div class="timeline">
+          <time class="timeline-date" datetime="2027-05-15">Sabato 15 maggio 2027</time>
+          <ul class="timeline-events">
+            <li><span class="timeline-time">14:45</span><span class="timeline-name">Accoglienza degli ospiti</span></li>
+            <li><span class="timeline-time">15:30</span><span class="timeline-name">Santa Messa</span></li>
+            <li><span class="timeline-time">17:00</span><span class="timeline-name">Cerimonia</span></li>
+            <li><span class="timeline-time">19:45</span><span class="timeline-name">Cena</span></li>
+            <li><span class="timeline-time">22:00</span><span class="timeline-name">Primo ballo</span></li>
+            <li><span class="timeline-time">23:00</span><span class="timeline-name">Taglio della torta</span></li>
+            <li><span class="timeline-time">00:15</span><span class="timeline-name">Ballo della sposa</span></li>
+            <li><span class="timeline-time">02:59</span><span class="timeline-name">Ultima canzone</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="section info-preview">
+      <div class="container">
+        <h2 class="section-title">Buono a sapersi</h2>
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 22h8"/>
+                <path d="M12 11v11"/>
+                <path d="m19 3-7 8-7-8Z"/>
+              </svg>
+            </div>
+            <h3>Quando dobbiamo arrivare?</h3>
+            <p>Sappiamo che i preparativi possono richiedere più tempo del previsto, ma vi chiediamo di non arrivare all'ultimo momento.
+               Innanzitutto, la cena sarà piuttosto tardi e l'accoglienza è la vostra ultima occasione per mangiare qualcosa prima;
+               e poi, Andris si annoierebbe senza di voi.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+                <circle cx="7" cy="17" r="2"/>
+                <path d="M9 17h6"/>
+                <circle cx="17" cy="17" r="2"/>
+              </svg>
+            </div>
+            <h3>Dove possiamo parcheggiare?</h3>
+            <p>Parcheggiare nelle vicinanze è quasi impossibile.
+               Vi consigliamo i mezzi pubblici o un taxi.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 9h4"/>
+                <path d="M12 7v5"/>
+                <path d="M14 22v-4a2 2 0 0 0-4 0v4"/>
+                <path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/>
+                <path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/>
+              </svg>
+            </div>
+            <h3>Dobbiamo per forza andare a Messa?</h3>
+            <p>Sappiamo che non tutti sono cattolici o praticanti: grazie per aver accettato che la messa nuziale sia importante per noi.
+               Durerà circa un'ora, quindi abbiate pazienza e fate semplicemente come le persone intorno a voi.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 6a2 2 0 1 1 2 2c-1 0-2 .7-2 1.6V11"/>
+                <path d="M12 11 3 17.5A1 1 0 0 0 3.6 19.3h16.8a1 1 0 0 0 .6-1.8L12 11Z"/>
+              </svg>
+            </div>
+            <h3>Cosa dobbiamo indossare?</h3>
+            <p>Non c'è un dress code né una palette di colori da seguire.
+               Vestitevi come vi piacerebbe vedervi nelle foto del matrimonio!
+               La location è in parte all'aperto e a maggio le serate possono essere ancora fresche, quindi vestitevi di conseguenza. (Non preoccupatevi, abbiamo un piano in caso di pioggia.)
+               La pista da ballo è il cortile interno di un chiostro: è irregolare e rustica, quindi vi consigliamo scarpe comode o un paio di ricambio.
+               
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+                <path d="M2.5 7.5 9.5 12.2"/>
+                <path d="M21.5 7.5 14.5 12.2"/>
+                <path d="M12 16.2c-.4-.3-2.6-1.6-2.6-3.1a1.3 1.3 0 0 1 2.6-.4 1.3 1.3 0 0 1 2.6.4c0 1.5-2.2 2.8-2.6 3.1Z"/>
+              </svg>
+            </div>
+            <h3>Cosa possiamo regalare?</h3>
+            <p>Saremmo felicissimi se il vostro regalo stesse in una busta.
+               Per il ballo della sposa, portate un biglietto della lotteria!
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 4v16"/>
+                <path d="M2 8h18a2 2 0 0 1 2 2v10"/>
+                <path d="M2 17h20"/>
+                <path d="M6 8v9"/>
+              </svg>
+            </div>
+            <h3>Dove alloggeremo?</h3>
+            <p>Se avete bisogno di aiuto per trovare un alloggio, fatecelo sapere!
+               Tra gli hotel vicini vi consigliamo il Mirage e l'Alice; anche Airbnb e gli ottimi mezzi pubblici notturni di Budapest sono buone opzioni.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3>E se non mangiamo di tutto?</h3>
+            <p>Se seguite una dieta particolare, fatecelo sapere almeno una settimana prima del matrimonio!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Come contattarci</h2>
+        <p class="contact-note">Se avete ancora domande, o volete semplicemente continuare a chiacchierare del vestito di Andi…</p>
+        <img class="contact-photo" src="images/photo.jpg" alt="Andi e Andris ad acquerello" loading="lazy">
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h3>Andi</h3>
+            <a class="contact-link" href="mailto:dreatoth95@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              dreatoth95@gmail.com
+            </a>
+            <a class="contact-link" href="tel:+36306614629">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              +36 30 66 14 629
+            </a>
+          </article>
+          <article class="contact-card">
+            <h3>Andris</h3>
+            <a class="contact-link" href="mailto:ecker.andris@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              ecker.andris@gmail.com
+            </a>
+            <a class="contact-link" href="tel:+36304088902">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              +36 30 40 88 902
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Andi &amp; Andris — 15 maggio 2027</p>
+    <p class="footer-note">Ci vediamo lì!</p>
+  </footer>
+
+  <script src="script.js?v=7"></script>
+</body>
+</html>
